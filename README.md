@@ -1,2 +1,5 @@
-# codeaibc-agha369-furniture-shop
-furniture-shop by Muhammad Masna
+# furniture-shop
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/furniture-shop/
